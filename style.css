@@ -68,6 +68,34 @@ h1 {
   line-height: 1.7;
 }
 
+.projects {
+  padding: 1rem 0 4rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  border: 1px solid #dce2ed;
+  border-radius: 0.75rem;
+  background: #fff;
+  line-height: 1.6;
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
+
+.project-tools {
+  color: #5266c7;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
 .site-footer {
   padding: 1.5rem 0;
   border-top: 1px solid #dce2ed;
